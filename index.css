@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure map popups/toolbars appear above navbar and other overlays */
+.leaflet-popup-pane,
+.leaflet-draw-tooltip,
+.leaflet-draw-toolbar,
+.leaflet-draw,
+.leaflet-control-container {
+  z-index: 12000 !important;
+}
+
+/* Optional: make Leaflet popup content readable in dark mode */
+:root.dark .leaflet-popup-content-wrapper,
+:root.dark .leaflet-popup-tip {
+  background: #1f2937; /* gray-800 */
+  color: #f3f4f6;      /* gray-100 */
+}
+
+/* Ensure generic fixed modals can be forced above navbar if needed */
+.modal-overlay-high {
+  z-index: 12000;
+}
+
+ /* In dark mode, ensure text inside white panels uses dark foreground for contrast.
+    Exclude elements that switch to a dark background (e.g. `dark:bg-gray-800`),
+    otherwise this would force dark text on a dark panel and make it unreadable. */
+:root.dark .bg-white:not([class*="dark:bg-"]) {
+  color: #111827; /* gray-900 */
+}
+/* Custom Tooltip Styling */
+.custom-tooltip {
+  background-color: rgba(17, 24, 39, 0.9) !important; /* gray-900 */
+  border: 1px solid rgba(55, 65, 81, 1) !important; /* gray-700 */
+  color: white !important;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace !important;
+  font-size: 11px !important;
+  padding: 6px 10px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06) !important;
+}
+
+.leaflet-tooltip-top:before,
+.leaflet-tooltip-bottom:before,
+.leaflet-tooltip-left:before,
+.leaflet-tooltip-right:before {
+  border: none !important;
+}

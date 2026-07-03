@@ -1,0 +1,60 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+
+# Local databases and runtime uploads
+*.sqlite
+*.db
+backend/uploads/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local project notes
+TODO.md
+replit.md
+.replit
+context.md
+agent-rules.md
+tasks.md
+
+# Debug and temporary files
+backend/*.txt
+backend/*.json
+!backend/package.json
+!backend/package-lock.json
+
+# Git integration
+.antigravity/
+ml_pipeline_reconciled.md
+algorand_integration.md
+project.md
+PROJECT_ATLAS.md
+.cursorrules
+ocr_field_extraction_prompt.md
